@@ -7,7 +7,6 @@ namespace CalculatorSolution.StepDefinitions
     {
         private readonly List<int> _inputNumbers = new List<int>();
         private readonly List<string> _operators = new List<string>();
-        private string _formula;
         private string _result;
 
         #region Given
@@ -50,13 +49,7 @@ namespace CalculatorSolution.StepDefinitions
                 this._inputNumbers.Add(value);
             }
         }
-
-        [Given(@"formula is (.*)")]
-        public void GivenFormulaIs(string formula)
-        {
-            _formula = formula;
-        }
-
+        
         #endregion
 
         #region When steps
